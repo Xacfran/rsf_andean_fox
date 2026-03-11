@@ -1,1 +1,1 @@
-# rsf_andean_fox
+# Resource Selection Functions of the Andean fox in Ecuador
